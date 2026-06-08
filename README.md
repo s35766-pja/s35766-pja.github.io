@@ -1,1 +1,2 @@
-# s35766-pja.github.io
+# Dziennik-Kolorów
+
